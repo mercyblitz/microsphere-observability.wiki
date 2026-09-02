@@ -3,7 +3,6 @@
 **observability-logging**
 
 - [DynamicLayout](io-microsphere-observability-logging-log4j2-DynamicLayout)
-- [LoggerUtils](io-microsphere-observability-logging-util-LoggerUtils)
 
 **observability-logging-spring-boot**
 
@@ -59,3 +58,7 @@
 - [PlatformMXBeanCondition](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-PlatformMXBeanCondition)
 - [SentinelMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SentinelMetricsAutoConfiguration)
 - [SystemMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SystemMetricsAutoConfiguration)
+
+**observability-metrics-spring-cloud**
+
+- [ServiceRegistrationMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-cloud-actuate-autoconfigure-ServiceRegistrationMetricsAutoConfiguration)

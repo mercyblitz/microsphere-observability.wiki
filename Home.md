@@ -4,7 +4,7 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 ## Project Information
 
-- **Current Version:** `0.2.0-SNAPSHOT`
+- **Current Version:** `0.2.2-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-observability](https://github.com/microsphere-projects/microsphere-observability)
@@ -16,10 +16,6 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 **`io.microsphere.observability.logging.log4j2`**
 
 - 📦 [DynamicLayout](io-microsphere-observability-logging-log4j2-DynamicLayout) - Class - Since 1.0.0
-
-**`io.microsphere.observability.logging.util`**
-
-- 📦 [LoggerUtils](io-microsphere-observability-logging-util-LoggerUtils) - Class - Since 1.0.0
 
 ### microsphere-observability-logging-spring-boot
 
@@ -129,6 +125,12 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 🏷️ [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnPlatformMXBeanAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnPlatformMXBeanAvailable) - Annotation - Since 1.0.0
 - 📦 [PlatformMXBeanCondition](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-PlatformMXBeanCondition) - Class - Since 1.0.0
+
+### microsphere-observability-metrics-spring-cloud
+
+**`io.microsphere.metrics.micrometer.spring.cloud.actuate.autoconfigure`**
+
+- 📦 [ServiceRegistrationMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-cloud-actuate-autoconfigure-ServiceRegistrationMetricsAutoConfiguration) - Class
 
 ## Quick Links
 
